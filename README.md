@@ -4,7 +4,8 @@ One MCP server, 40 Steadyfetch actors on Apify, pinned into a single tool list a
 without browsing a store. Ad, video, reel and audio transcripts; Google Trends and keyword demand;
 job boards; Amazon product data; Instagram.
 
-Everything here is pay-per-event on Apify: **you are charged per delivered item, never on a miss.**
+Everything here is pay-per-event on Apify: **you are charged per delivered item.** Some actors also charge
+a small check fee when a fresh read finds nothing new; the actor's Pricing tab lists it.
 A link that cannot be reached, a video with no speech, a keyword Google has no data for, a removed
 ad — all come back as rows marked uncharged. Actor listings, input fields and current prices live at
 [apify.com/steadyfetch](https://apify.com/steadyfetch).

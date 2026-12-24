@@ -1,7 +1,7 @@
 {
   "name": "steadyfetch-agent-tools",
   "version": "1.0.0",
-  "description": "Ad, video, reel and audio transcripts plus Google Trends, keyword volume, job-board and Amazon data through Apify's MCP server — 40 pay-per-event Steadyfetch actors, charged per delivered item, never on a miss. Needs an Apify API token.",
+  "description": "Ad, video, reel and audio transcripts plus Google Trends, keyword volume, job-board and Amazon data through Apify's MCP server — 40 pay-per-event Steadyfetch actors, charged per delivered item, plus a small check fee on some actors when a fresh read finds nothing new. Needs an Apify API token.",
   "author": {
     "name": "Steadyfetch"
   },
