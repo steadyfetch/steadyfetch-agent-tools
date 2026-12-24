@@ -108,7 +108,8 @@ itself is not the same on every actor.
   audio or video URL.
 - `skills/apify-ad-creative-transcripts/` — Meta, TikTok, LinkedIn and Google ad creative.
 
-Both carry live prices read on 2026-09-23 and the command to re-read them, because prices change.
+Both say what each actor charges for and give the command that reads its live price. They quote no
+figures, because prices change.
 
 ## License
 
